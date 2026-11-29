@@ -1,6 +1,7 @@
+
 {
-  "supabaseUrl": "",
-  "supabaseAnonKey": "",
+  "supabaseUrl": "https://yletryfemrfhxkswcuxz.supabase.co",
+  "supabaseAnonKey": "sb_publishable_RHldYXdXFDw2vg57cqWRxw_9oack_oM",
   "router": "history",
-  "siteUrl": ""
+  "siteUrl": "https://creative-studio-e2b.pages.dev"
 }
