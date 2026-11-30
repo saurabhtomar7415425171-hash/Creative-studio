@@ -1,7 +1,7 @@
 
 {
   "supabaseUrl": "https://yletryfemrfhxkswcuxz.supabase.co",
-  "supabaseAnonKey": "sb_publishable_RHldYXdXFDw2vg57cqWRxw_9oack_oM",
+  "supabaseAnonKey": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InlsZXRyeWZlbXJmaHhrc3djdXh6Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTU4MjE2NjksImV4cCI6MjExMTM5NzY2OX0.lEzV_DHNjSl9q_idJoEbkKIgR42Y0wBGaReTdoMrijM",
   "router": "history",
   "siteUrl": "https://creative-studio-e2b.pages.dev"
 }
